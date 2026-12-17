@@ -20,7 +20,7 @@ Search PDFs in your browser, compare how often a term appears in each paper and 
 <h3>InsightAI</h3>
 Explore sales with SQL or import a CSV to spot missing values, review incomplete rows and chart the results.
 <br><br>
-<a href="https://github.com/Aditya-Kusale/Insight-AI-Generative-AI-Data-Intelligence-Platform">Code</a> · <a href="https://github.com/Aditya-Kusale/Insight-AI-Generative-AI-Data-Intelligence-Platform/blob/main/assets/bi-wizard.png">Dataset overview</a> · <a href="https://insightai-generative-ai-data-intelligence-platform.streamlit.app/">Demo</a>
+<a href="https://github.com/Aditya-Kusale/Insight-AI-Generative-AI-Data-Intelligence-Platform">Code</a> · <a href="https://github.com/Aditya-Kusale/Insight-AI-Generative-AI-Data-Intelligence-Platform/blob/main/assets/bi-wizard.png">Dataset overview</a> · <a href="https://insightai-generative-ai-data-intelligence-platform.streamlit.app/">Demo (earlier version)</a>
 </td>
 </tr>
 <tr>
