@@ -4,9 +4,7 @@ I’m Aditya, a developer working on search, machine learning and data visualiza
 
 **Open to entry-level roles in software, data and AI, and to project collaborations.** [Connect on LinkedIn](https://www.linkedin.com/in/aditya-kusale/)
 
-## Selected work
-
-The screenshots show the latest interfaces. Live demos may run earlier versions.
+## Projects
 
 <table>
 <tr>
@@ -15,14 +13,14 @@ The screenshots show the latest interfaces. Live demos may run earlier versions.
 <h3>ResearchLens AI</h3>
 Search PDFs in your browser, compare how often a term appears in each paper and open the first matching page.
 <br><br>
-<a href="https://github.com/Aditya-Kusale/ResearchLens-AI-Research-Workspace/tree/e013a26c0d4da193f3cf38a308d1cbc4aee7c83c">Code</a> · <a href="https://github.com/Aditya-Kusale/ResearchLens-AI-Research-Workspace/blob/e013a26c0d4da193f3cf38a308d1cbc4aee7c83c/assets/compare.png">Compare papers</a> · <a href="https://aditya-kusale.github.io/ResearchLens-AI-Research-Workspace/">Demo</a>
+<a href="https://github.com/Aditya-Kusale/ResearchLens-AI-Research-Workspace">Code</a> · <a href="https://github.com/Aditya-Kusale/ResearchLens-AI-Research-Workspace/blob/main/assets/compare.png">Compare papers</a> · <a href="https://aditya-kusale.github.io/ResearchLens-AI-Research-Workspace/">Demo</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Aditya-Kusale/Insight-AI-Generative-AI-Data-Intelligence-Platform"><img src="assets/insight.jpg" width="100%" alt="InsightAI sales report"></a>
 <h3>InsightAI</h3>
 Explore sales with SQL or import a CSV to spot missing values, review incomplete rows and chart the results.
 <br><br>
-<a href="https://github.com/Aditya-Kusale/Insight-AI-Generative-AI-Data-Intelligence-Platform/tree/3b13ccbfcb287e3b14ccf95903453d87fc228c1e">Code</a> · <a href="https://github.com/Aditya-Kusale/Insight-AI-Generative-AI-Data-Intelligence-Platform/blob/3b13ccbfcb287e3b14ccf95903453d87fc228c1e/assets/bi-wizard.png">Dataset overview</a> · <a href="https://insightai-generative-ai-data-intelligence-platform.streamlit.app/">Demo</a>
+<a href="https://github.com/Aditya-Kusale/Insight-AI-Generative-AI-Data-Intelligence-Platform">Code</a> · <a href="https://github.com/Aditya-Kusale/Insight-AI-Generative-AI-Data-Intelligence-Platform/blob/main/assets/bi-wizard.png">Dataset overview</a> · <a href="https://insightai-generative-ai-data-intelligence-platform.streamlit.app/">Demo</a>
 </td>
 </tr>
 <tr>
@@ -31,22 +29,33 @@ Explore sales with SQL or import a CSV to spot missing values, review incomplete
 <h3>Stride Lab</h3>
 Compare three classifiers on synthetic athlete data. Switch between precision and recall to see how the rankings change.
 <br><br>
-<a href="https://github.com/Aditya-Kusale/Sports-Injury-Prediction-ML/tree/f391cf51bc778068d75775cbc84908150b2bb585">Code</a> · <a href="https://github.com/Aditya-Kusale/Sports-Injury-Prediction-ML/blob/f391cf51bc778068d75775cbc84908150b2bb585/assets/comparison.png">Model rankings</a> · <a href="https://github.com/Aditya-Kusale/Sports-Injury-Prediction-ML/blob/main/SPORTSJINJURY.ipynb">Notebook</a>
+<a href="https://github.com/Aditya-Kusale/Sports-Injury-Prediction-ML">Code</a> · <a href="https://github.com/Aditya-Kusale/Sports-Injury-Prediction-ML/blob/main/assets/comparison.png">Model rankings</a> · <a href="https://github.com/Aditya-Kusale/Sports-Injury-Prediction-ML/blob/main/SPORTSJINJURY.ipynb">Notebook</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Aditya-Kusale/StockWise-Inventory-Dashboard"><img src="assets/stockwise.jpg" width="100%" alt="StockWise inventory overview"></a>
 <h3>StockWise</h3>
 See which categories hold the most stock, then open a restock alert to find the products running low.
 <br><br>
-<a href="https://github.com/Aditya-Kusale/StockWise-Inventory-Dashboard/tree/d7b3dfffb69fa95bf49bcde5e7f5a991693cbf8e">Code</a> · <a href="https://github.com/Aditya-Kusale/StockWise-Inventory-Dashboard/blob/d7b3dfffb69fa95bf49bcde5e7f5a991693cbf8e/assets/categories.png">Category view</a> · <a href="https://aditya-kusale.github.io/StockWise-Inventory-Dashboard/">Demo</a>
+<a href="https://github.com/Aditya-Kusale/StockWise-Inventory-Dashboard">Code</a> · <a href="https://github.com/Aditya-Kusale/StockWise-Inventory-Dashboard/blob/main/assets/categories.png">Category view</a> · <a href="https://aditya-kusale.github.io/StockWise-Inventory-Dashboard/">Demo</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Aditya-Kusale/CloudPilot-AI"><img src="assets/cloudpilot.png" width="100%" alt="CloudPilot session timers for three simulated cloud providers"></a>
+<h3>CloudPilot AI</h3>
+Simulate AWS, Azure and Google Cloud sessions locally. Filter logs by severity and source to trace recurring errors.
+<br><br>
+<a href="https://github.com/Aditya-Kusale/CloudPilot-AI">Code</a> · <a href="https://github.com/Aditya-Kusale/CloudPilot-AI/blob/main/docs/log-explorer.png">Log explorer</a> · <a href="https://github.com/Aditya-Kusale/CloudPilot-AI#run-locally">Run locally</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Aditya-Kusale/Multilingual-AI-Research-Assistant-Using-RAG"><img src="assets/multilingual.svg" width="100%" alt="Diagram of the multilingual search and citation workflow"></a>
+<h3>Polyglot · Multilingual AI Research Assistant</h3>
+Search English, Hindi, French and Chinese sources. The assistant reranks passages and cites the sources behind its answers.
+<br><br>
+<a href="https://github.com/Aditya-Kusale/Multilingual-AI-Research-Assistant-Using-RAG">Code</a> · <a href="https://polyglot-multilingual-research-assistant.streamlit.app/">Demo</a>
 </td>
 </tr>
 </table>
-
-## Cloud and search projects
-
-- **[CloudPilot AI](https://github.com/Aditya-Kusale/CloudPilot-AI/tree/04c8bff7263ac438aad946b2c8a299379fba6c8c)** simulates AWS, Azure and Google Cloud sessions. Its [log explorer](https://github.com/Aditya-Kusale/CloudPilot-AI/blob/04c8bff7263ac438aad946b2c8a299379fba6c8c/docs/log-explorer.png) filters local events by severity and source.
-- **[Multilingual AI Research Assistant Using RAG](https://github.com/Aditya-Kusale/Multilingual-AI-Research-Assistant-Using-RAG)** retrieves across English, Hindi, French and Chinese sources, reranks results and generates answers with citations. [Live dashboard](https://polyglot-multilingual-research-assistant.streamlit.app/)
 
 ## Tools I use
 
