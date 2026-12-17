@@ -11,14 +11,14 @@ I’m Aditya, a developer working on search, machine learning and data visualiza
 <td width="50%" valign="top">
 <a href="https://aditya-kusale.github.io/ResearchLens-AI-Research-Workspace/"><img src="assets/researchlens.jpg" width="100%" alt="ResearchLens paper library"></a>
 <h3>ResearchLens AI</h3>
-Search PDFs in your browser, compare how often a term appears in each paper and open the first matching page.
+Search PDFs in your browser, compare how often a term appears in each paper and download ranked passages with page citations.
 <br><br>
 <strong><a href="https://aditya-kusale.github.io/ResearchLens-AI-Research-Workspace/">Open dashboard</a></strong> · <a href="https://github.com/Aditya-Kusale/ResearchLens-AI-Research-Workspace">Code</a> · <a href="https://github.com/Aditya-Kusale/ResearchLens-AI-Research-Workspace/blob/main/assets/compare.png">Compare papers</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://insight-ai-aditya.vercel.app/"><img src="assets/insight.jpg" width="100%" alt="InsightAI sales report"></a>
 <h3>InsightAI</h3>
-Explore Chinook sales, inspect the SQL, compare revenue and orders, and export report data. The full local app also supports CSV imports.
+Explore Chinook sales, inspect the SQL, compare revenue and orders, and export report data. Import a CSV for private analysis in your browser.
 <br><br>
 <strong><a href="https://insight-ai-aditya.vercel.app/">Open dashboard</a></strong> · <a href="https://github.com/Aditya-Kusale/Insight-AI-Generative-AI-Data-Intelligence-Platform">Code</a> · <a href="https://github.com/Aditya-Kusale/Insight-AI-Generative-AI-Data-Intelligence-Platform/blob/main/assets/bi-wizard.png">Dataset overview</a>
 </td>
@@ -43,7 +43,7 @@ See which categories hold the most stock, then open a restock alert to find the 
 <td width="50%" valign="top">
 <a href="https://cloudpilot-aditya.vercel.app/"><img src="assets/cloudpilot.png" width="100%" alt="CloudPilot session timers for three simulated cloud providers"></a>
 <h3>CloudPilot AI</h3>
-Simulate AWS, Azure and Google Cloud sessions locally. Filter logs by severity and source to trace recurring errors.
+Simulate cloud sessions and trace errors in local logs. The private launcher checks account identity and resource states for AWS, Azure and Google Cloud.
 <br><br>
 <strong><a href="https://cloudpilot-aditya.vercel.app/">Open dashboard</a></strong> · <a href="https://github.com/Aditya-Kusale/CloudPilot-AI">Code</a> · <a href="https://github.com/Aditya-Kusale/CloudPilot-AI/blob/main/docs/log-explorer.png">Log explorer</a> · <a href="https://github.com/Aditya-Kusale/CloudPilot-AI#run-locally">Run locally</a>
 </td>
