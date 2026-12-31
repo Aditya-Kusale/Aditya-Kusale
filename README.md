@@ -48,9 +48,9 @@ Simulate cloud sessions and trace errors in local logs. The private launcher che
 <strong><a href="https://cloudpilot-aditya.vercel.app/">Open dashboard</a></strong> · <a href="https://github.com/Aditya-Kusale/CloudPilot-AI">Code</a> · <a href="https://github.com/Aditya-Kusale/CloudPilot-AI/blob/main/docs/log-explorer.png">Log explorer</a> · <a href="https://github.com/Aditya-Kusale/CloudPilot-AI#run-locally">Run locally</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://polyglot-multilingual-research-assistant.streamlit.app/"><img src="assets/multilingual.svg" width="100%" alt="Diagram of the multilingual search and citation workflow"></a>
+<a href="https://polyglot-multilingual-research-assistant.streamlit.app/"><img src="assets/multilingual.svg" width="100%" alt="Open Polyglot. The diagram shows the local pipeline retrieving, reranking and citing passages."></a>
 <h3>Polyglot · Multilingual AI Research Assistant</h3>
-Search English, Hindi, French and Chinese sources. The assistant reranks passages and cites its sources. Streamlit may ask you to wake the app.
+Search English, Hindi, French and Chinese papers and follow citations to the original passages. The full local pipeline adds reranking. Streamlit may ask you to wake the demo.
 <br><br>
 <strong><a href="https://polyglot-multilingual-research-assistant.streamlit.app/">Open dashboard</a></strong> · <a href="https://github.com/Aditya-Kusale/Multilingual-AI-Research-Assistant-Using-RAG">Code</a>
 </td>
